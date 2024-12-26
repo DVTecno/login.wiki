@@ -1,5 +1,3 @@
-# Implementación del Login en Angular 19
-
 Esta página describe cómo se implementó la funcionalidad de login en el proyecto de Angular 19.
 
 ## Requisitos Previos
